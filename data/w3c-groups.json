@@ -2,9 +2,9 @@
   "_metadata": {
     "fileType": "groups",
     "filename": "w3c-groups.json",
-    "lastChecked": "Sun, 22 Nov 2026 12:42:36 GMT",
-    "startTime": "2026-11-22T05:27:23.979Z",
-    "duration": "4m26s",
+    "lastChecked": "Sun, 29 Nov 2026 13:14:50 GMT",
+    "startTime": "2026-11-29T05:56:40.490Z",
+    "duration": "4m30s",
     "entryCount": 964
   },
   "https://api.w3.org/groups/cg": {
@@ -849,13 +849,13 @@
     }
   },
   "https://api.w3.org/groups/cg/a11y-discov-vocab/participations": {
-    "fetchedAt": "Sun, 20 Sep 2026 03:46:21 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 33,
+      "total": 34,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a11y-discov-vocab"
@@ -992,6 +992,10 @@
           {
             "href": "https://api.w3.org/participations/47632",
             "title": "Khushboo Parmar"
+          },
+          {
+            "href": "https://api.w3.org/participations/49962",
+            "title": "Adam Ali"
           }
         ],
         "self": {
@@ -1007,18 +1011,23 @@
     }
   },
   "https://api.w3.org/groups/cg/a11y-discov-vocab/users": {
-    "fetchedAt": "Sun, 20 Sep 2026 03:46:22 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 33,
+      "total": 34,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a11y-discov-vocab"
         },
         "users": [
+          {
+            "href": "https://api.w3.org/users/2g87ohg4rluscc004kwwg08g4ksk088",
+            "title": "Adam Ali",
+            "former": false
+          },
           {
             "href": "https://api.w3.org/users/dds6x7mm67cokko04o0k08w8c44gcg8",
             "title": "Muhammad Sharique Baig",
@@ -1236,13 +1245,13 @@
     }
   },
   "https://api.w3.org/groups/cg/a11yedge/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:25 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 66,
+      "total": 67,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a11yedge"
@@ -1511,6 +1520,10 @@
           {
             "href": "https://api.w3.org/participations/49911",
             "title": "Make-Accessible Tech"
+          },
+          {
+            "href": "https://api.w3.org/participations/49963",
+            "title": "Adam Ali"
           }
         ],
         "self": {
@@ -1526,13 +1539,13 @@
     }
   },
   "https://api.w3.org/groups/cg/a11yedge/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:26 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 64,
+      "total": 65,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a11yedge"
@@ -1551,6 +1564,11 @@
           {
             "href": "https://api.w3.org/users/1oa439wgkosgskkscwkwgw0wgsgwsg0",
             "title": "Emily Marie Ahtunan",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/2g87ohg4rluscc004kwwg08g4ksk088",
+            "title": "Adam Ali",
             "former": false
           },
           {
@@ -1910,13 +1928,13 @@
     }
   },
   "https://api.w3.org/groups/cg/a2wf/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:34 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:52 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 23,
+      "total": 25,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a2wf"
@@ -2013,6 +2031,14 @@
           {
             "href": "https://api.w3.org/participations/49856",
             "title": "Reshma Kumar"
+          },
+          {
+            "href": "https://api.w3.org/participations/49932",
+            "title": "Mark Toadvine"
+          },
+          {
+            "href": "https://api.w3.org/participations/49941",
+            "title": "Jiangsu Administration Institute"
           }
         ],
         "self": {
@@ -2028,13 +2054,13 @@
     }
   },
   "https://api.w3.org/groups/cg/a2wf/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:34 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:52 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 27,
+      "total": 29,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/a2wf"
@@ -2126,6 +2152,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/1xrd6fbydc4gogck8cs4c48c4cw44cw",
             "title": "Sandor Major",
             "former": false
@@ -2153,6 +2184,11 @@
           {
             "href": "https://api.w3.org/users/4lj971gve36soooowws8go40w0c80ko",
             "title": "Dan Storbaek",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/gu0ni98cc2884wwococ8oskwc00g4w8",
+            "title": "Mark Toadvine",
             "former": false
           },
           {
@@ -2227,13 +2263,13 @@
     }
   },
   "https://api.w3.org/groups/cg/accessible-syncmedia-pub/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:45:39 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:45 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 19,
+      "total": 20,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/accessible-syncmedia-pub"
@@ -2314,6 +2350,10 @@
           {
             "href": "https://api.w3.org/participations/49704",
             "title": "Fondazione LIA"
+          },
+          {
+            "href": "https://api.w3.org/participations/49961",
+            "title": "Adam Ali"
           }
         ],
         "self": {
@@ -2329,18 +2369,23 @@
     }
   },
   "https://api.w3.org/groups/cg/accessible-syncmedia-pub/users": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:49:23 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:45 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 32,
+      "total": 33,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/accessible-syncmedia-pub"
         },
         "users": [
+          {
+            "href": "https://api.w3.org/users/2g87ohg4rluscc004kwwg08g4ksk088",
+            "title": "Adam Ali",
+            "former": false
+          },
           {
             "href": "https://api.w3.org/users/sh4o7uxzxz44gocwkwcs04oo08wwkc4",
             "title": "Stacy Branham",
@@ -4054,13 +4099,13 @@
     }
   },
   "https://api.w3.org/groups/cg/adacg/participations": {
-    "fetchedAt": "Sun, 11 Oct 2026 04:25:56 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 10,
+      "total": 11,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/adacg"
@@ -4105,6 +4150,10 @@
           {
             "href": "https://api.w3.org/participations/49414",
             "title": "XINGHUA ZHAO"
+          },
+          {
+            "href": "https://api.w3.org/participations/49974",
+            "title": "yanfeng liu"
           }
         ],
         "self": {
@@ -4120,13 +4169,13 @@
     }
   },
   "https://api.w3.org/groups/cg/adacg/users": {
-    "fetchedAt": "Sun, 11 Oct 2026 04:25:57 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 10,
+      "total": 11,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/adacg"
@@ -4170,6 +4219,11 @@
           {
             "href": "https://api.w3.org/users/st73uma628048sgskk844gc4o088s4k",
             "title": "Lars Kæraa Lücke",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -4234,13 +4288,13 @@
     }
   },
   "https://api.w3.org/groups/cg/adaptation/participations": {
-    "fetchedAt": "Sun, 16 Aug 2026 01:19:18 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:47 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 8,
+      "total": 9,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/adaptation"
@@ -4277,6 +4331,10 @@
           {
             "href": "https://api.w3.org/participations/48827",
             "title": "Patrick Keenan"
+          },
+          {
+            "href": "https://api.w3.org/participations/49960",
+            "title": "Adam Ali"
           }
         ],
         "self": {
@@ -4292,18 +4350,23 @@
     }
   },
   "https://api.w3.org/groups/cg/adaptation/users": {
-    "fetchedAt": "Sun, 16 Aug 2026 01:19:18 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:47 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 10,
+      "total": 11,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/adaptation"
         },
         "users": [
+          {
+            "href": "https://api.w3.org/users/2g87ohg4rluscc004kwwg08g4ksk088",
+            "title": "Adam Ali",
+            "former": false
+          },
           {
             "href": "https://api.w3.org/users/rqjspzlmiq8c0kk8goos4c480w8wccs",
             "title": "Matthew Atkinson",
@@ -5188,13 +5251,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agent-conformance/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:31 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 27,
+      "total": 28,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agent-conformance"
@@ -5307,6 +5370,10 @@
           {
             "href": "https://api.w3.org/participations/49892",
             "title": "Anchal Gautam"
+          },
+          {
+            "href": "https://api.w3.org/participations/49972",
+            "title": "yanfeng liu"
           }
         ],
         "self": {
@@ -5322,13 +5389,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agent-conformance/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:31 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 32,
+      "total": 33,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agent-conformance"
@@ -5427,6 +5494,11 @@
           {
             "href": "https://api.w3.org/users/4laf48xkdl0k8008csocg8og4wgkg44",
             "title": "Raphael La Touche",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -5546,13 +5618,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agent-identity/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:17 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:50 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 70,
+      "total": 72,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agent-identity"
@@ -5605,10 +5677,6 @@
           {
             "href": "https://api.w3.org/participations/47941",
             "title": "jeroen schoemaker"
-          },
-          {
-            "href": "https://api.w3.org/participations/48070",
-            "title": "Nanjing univirsity"
           },
           {
             "href": "https://api.w3.org/participations/48072",
@@ -5837,6 +5905,18 @@
           {
             "href": "https://api.w3.org/participations/49849",
             "title": "Hive Life Haven Inc"
+          },
+          {
+            "href": "https://api.w3.org/participations/49928",
+            "title": "András Járó"
+          },
+          {
+            "href": "https://api.w3.org/participations/49937",
+            "title": "Jiangsu Administration Institute"
+          },
+          {
+            "href": "https://api.w3.org/participations/49996",
+            "title": "William Paulton"
           }
         ],
         "self": {
@@ -5852,13 +5932,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agent-identity/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:33 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:50 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 71,
+      "total": 73,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agent-identity"
@@ -6035,6 +6115,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/5j9p8rvcf9c0k4skwws4kokoocwgw0",
+            "title": "András Járó",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/71v497uavw08ck8w4gsg4g808c8w4s4",
             "title": "Lars Kersten Kroehl",
             "former": false
@@ -6107,6 +6192,11 @@
           {
             "href": "https://api.w3.org/users/og2g0l1xwy88o0c44o8ksg8c48ckwgk",
             "title": "Amey Parle",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/gkhnbs0kdao8owgowswgwk80c4484ko",
+            "title": "William Paulton",
             "former": false
           },
           {
@@ -6631,13 +6721,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agentprotocol/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:37 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:54 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 234,
+      "total": 239,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agentprotocol"
@@ -7578,6 +7668,26 @@
           {
             "href": "https://api.w3.org/participations/49906",
             "title": "Samman Das"
+          },
+          {
+            "href": "https://api.w3.org/participations/49971",
+            "title": "yanfeng liu"
+          },
+          {
+            "href": "https://api.w3.org/participations/49995",
+            "title": "William Paulton"
+          },
+          {
+            "href": "https://api.w3.org/participations/49999",
+            "title": "Aunatron Systems Limited"
+          },
+          {
+            "href": "https://api.w3.org/participations/50001",
+            "title": "Fuqiao Xue"
+          },
+          {
+            "href": "https://api.w3.org/participations/50009",
+            "title": "TITAN Capital Forensics LLC"
           }
         ],
         "self": {
@@ -7593,13 +7703,13 @@
     }
   },
   "https://api.w3.org/groups/cg/agentprotocol/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:37 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 284,
+      "total": 289,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/agentprotocol"
@@ -8056,6 +8166,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/a76s3qb59mw4ccs8ww8ocg4k0o0g808",
+            "title": "Shady Ismail",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/4oqwtbgg5uyo0ogkg4ogcs8gkg0osws",
             "title": "Ajay Jadhav",
             "former": false
@@ -8276,6 +8391,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/8msvciyngdoo0ssgoo404ogoks004ks",
             "title": "Yisha Liu",
             "former": false
@@ -8441,6 +8561,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/gkhnbs0kdao8owgowswgwk80c4484ko",
+            "title": "William Paulton",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/7o4ri7skneccs0k0cg40occww408ok0",
             "title": "Jim Peng",
             "former": false
@@ -8453,6 +8578,11 @@
           {
             "href": "https://api.w3.org/users/1zwixnhdnv280kgkg08scs8080g8sow",
             "title": "Song Peng",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/hefok73n7tsgckkww0s880c04w0g44w",
+            "title": "Kelvin Peprah",
             "former": false
           },
           {
@@ -8841,6 +8971,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/2bhyv8h6u2ckc4wwsko88o4s040okok",
+            "title": "Fuqiao Xue",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/2f13urw1k5lww4kg8o0sw8k080ccoc8",
             "title": "tung xue",
             "former": false
@@ -9077,13 +9212,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ai-agent-memory-interop/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:36 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:54 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 41,
+      "total": 45,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ai-agent-memory-interop"
@@ -9252,6 +9387,22 @@
           {
             "href": "https://api.w3.org/participations/49923",
             "title": "AI Delta Systems Co., Ltd."
+          },
+          {
+            "href": "https://api.w3.org/participations/49939",
+            "title": "Jiangsu Administration Institute"
+          },
+          {
+            "href": "https://api.w3.org/participations/49959",
+            "title": "Arizona State University"
+          },
+          {
+            "href": "https://api.w3.org/participations/50013",
+            "title": "cesar agliardi pereira"
+          },
+          {
+            "href": "https://api.w3.org/participations/50017",
+            "title": "Multitude AI"
           }
         ],
         "self": {
@@ -9267,18 +9418,23 @@
     }
   },
   "https://api.w3.org/groups/cg/ai-agent-memory-interop/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:36 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:54 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 41,
+      "total": 45,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ai-agent-memory-interop"
         },
         "users": [
+          {
+            "href": "https://api.w3.org/users/3w2idqd260owg8s400wck04o4ow88o0",
+            "title": "cesar agliardi pereira",
+            "former": false
+          },
           {
             "href": "https://api.w3.org/users/pohaymkmd0gko4gcsw4cswwwko88c4w",
             "title": "Evgenii Arsentev",
@@ -9317,6 +9473,16 @@
           {
             "href": "https://api.w3.org/users/1abxgex5jqv44ko0wo8ss0wo44wsckc",
             "title": "Scott Carroll",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/rkf8qt0f55ccosk8gg8ws8wcgckksk4",
+            "title": "Chandi Cumaranatunge",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/9fydy0xafqoso8kcokcksoock0ww00g",
+            "title": "Daniel Dizon",
             "former": false
           },
           {
@@ -9407,6 +9573,11 @@
           {
             "href": "https://api.w3.org/users/a2vr3lmpxiwwg8s0go8woog4sg8g8s0",
             "title": "Shubo Li",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -9536,13 +9707,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ai-computed-provenance/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:59 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 15,
+      "total": 16,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ai-computed-provenance"
@@ -9607,6 +9778,10 @@
           {
             "href": "https://api.w3.org/participations/49600",
             "title": "LA TOUCHE HOLDINGS LTD"
+          },
+          {
+            "href": "https://api.w3.org/participations/49940",
+            "title": "Jiangsu Administration Institute"
           }
         ],
         "self": {
@@ -9622,13 +9797,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ai-computed-provenance/users": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:59 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:56 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 15,
+      "total": 16,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ai-computed-provenance"
@@ -9662,6 +9837,11 @@
           {
             "href": "https://api.w3.org/users/4laf48xkdl0k8008csocg8og4wgkg44",
             "title": "Raphael La Touche",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -10644,13 +10824,13 @@
     }
   },
   "https://api.w3.org/groups/cg/aikr/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:40 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:57 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 135,
+      "total": 139,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/aikr"
@@ -11195,6 +11375,22 @@
           {
             "href": "https://api.w3.org/participations/49896",
             "title": "Jacob Everist"
+          },
+          {
+            "href": "https://api.w3.org/participations/49953",
+            "title": "XINGHUA ZHAO"
+          },
+          {
+            "href": "https://api.w3.org/participations/49954",
+            "title": "Charlemagne Labs, Inc."
+          },
+          {
+            "href": "https://api.w3.org/participations/49968",
+            "title": "Prasanna Bableshwar"
+          },
+          {
+            "href": "https://api.w3.org/participations/49992",
+            "title": "William Paulton"
           }
         ],
         "self": {
@@ -11210,13 +11406,13 @@
     }
   },
   "https://api.w3.org/groups/cg/aikr/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:40 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:58 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 133,
+      "total": 137,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/aikr"
@@ -11275,6 +11471,11 @@
           {
             "href": "https://api.w3.org/users/72dc86ainj0gwoggs84g0go04cs40cw",
             "title": "Ehab Ashour",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/tthn6qp1ehc88osggw4s4gowksk0000",
+            "title": "Prasanna Bableshwar",
             "former": false
           },
           {
@@ -11638,6 +11839,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/gkhnbs0kdao8owgowswgwk80c4484ko",
+            "title": "William Paulton",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/sep4mifb3r448ggc4okk4w8occo8ww4",
             "title": "Niklas Petersen",
             "former": false
@@ -11730,6 +11936,11 @@
           {
             "href": "https://api.w3.org/users/f6pik58pvjkswk0o4cwocs04c80ck0o",
             "title": "Floriano Scioscia",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/5cghzol85rksgk0808okocskwogk0g0",
+            "title": "Staford Titus Selvaraj",
             "former": false
           },
           {
@@ -11883,6 +12094,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/dv06m9yyx7so0ww8scc8k880wwsw8s0",
+            "title": "XINGHUA ZHAO",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/2q7yuoz8tbcwosg0gw4cso0w0scw4gs",
             "title": "राम सङ्गिन्",
             "former": false
@@ -11939,13 +12155,13 @@
     }
   },
   "https://api.w3.org/groups/cg/aivs/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:56 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:53 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 20,
+      "total": 21,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/aivs"
@@ -12030,6 +12246,10 @@
           {
             "href": "https://api.w3.org/participations/49599",
             "title": "LA TOUCHE HOLDINGS LTD"
+          },
+          {
+            "href": "https://api.w3.org/participations/49929",
+            "title": "András Járó"
           }
         ],
         "self": {
@@ -12045,13 +12265,13 @@
     }
   },
   "https://api.w3.org/groups/cg/aivs/users": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:57 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:53 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 20,
+      "total": 21,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/aivs"
@@ -12095,6 +12315,11 @@
           {
             "href": "https://api.w3.org/users/jxfk5l13tc0wgokw0g8ssgsoos080ow",
             "title": "Julian Joseph",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/5j9p8rvcf9c0k4skwws4kokoocwgw0",
+            "title": "András Járó",
             "former": false
           },
           {
@@ -12447,13 +12672,13 @@
     }
   },
   "https://api.w3.org/groups/cg/antifraud/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:42 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:00 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 120,
+      "total": 122,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/antifraud"
@@ -12938,6 +13163,14 @@
           {
             "href": "https://api.w3.org/participations/49910",
             "title": "Sarah McKenna"
+          },
+          {
+            "href": "https://api.w3.org/participations/49980",
+            "title": "Alissa Cooper"
+          },
+          {
+            "href": "https://api.w3.org/participations/49981",
+            "title": "Wasif Faisal"
           }
         ],
         "self": {
@@ -12953,13 +13186,13 @@
     }
   },
   "https://api.w3.org/groups/cg/antifraud/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:43 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:00 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 243,
+      "total": 245,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/antifraud"
@@ -13181,6 +13414,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/qlmyfej40wg88k040c8s840cg0o8gcw",
+            "title": "Alissa Cooper",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/k8tkuzlvws0ok8c4cwkwcwkg4k4wc80",
             "title": "Pedro Costa",
             "former": false
@@ -13293,6 +13531,11 @@
           {
             "href": "https://api.w3.org/users/i1xeb0zsge808ksccsoo840wcgcgswo",
             "title": "Andrew Ensley",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/21oqdyvh1rj4ow4s80kwgkwc4sogocc",
+            "title": "Wasif Faisal",
             "former": false
           },
           {
@@ -18028,13 +18271,13 @@
     }
   },
   "https://api.w3.org/groups/cg/atp/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:51 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 22,
+      "total": 24,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/atp"
@@ -18127,6 +18370,14 @@
           {
             "href": "https://api.w3.org/participations/49608",
             "title": "Victor Lu"
+          },
+          {
+            "href": "https://api.w3.org/participations/49947",
+            "title": "Tetsuroh Hori"
+          },
+          {
+            "href": "https://api.w3.org/participations/49973",
+            "title": "yanfeng liu"
           }
         ],
         "self": {
@@ -18142,13 +18393,13 @@
     }
   },
   "https://api.w3.org/groups/cg/atp/users": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:51 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 22,
+      "total": 24,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/atp"
@@ -18190,6 +18441,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/rurhk6esq9wk8sccgwcg8s4ookcoows",
+            "title": "Tetsuroh Hori",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/rxbgmtj747400wks08c8cw8c0s80gsc",
             "title": "Sakshi Jaisinghani",
             "former": false
@@ -18207,6 +18463,11 @@
           {
             "href": "https://api.w3.org/users/j1pnjx9qx28kksosgo8s40cskc88okg",
             "title": "Larry Lewis",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -22680,13 +22941,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ce-dpp/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:39 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:11 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 65,
+      "total": 66,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ce-dpp"
@@ -22951,6 +23212,10 @@
           {
             "href": "https://api.w3.org/participations/49479",
             "title": "Johan Anderson"
+          },
+          {
+            "href": "https://api.w3.org/participations/50002",
+            "title": "Narravero GmbH"
           }
         ],
         "self": {
@@ -22966,13 +23231,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ce-dpp/users": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:39 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:12 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 71,
+      "total": 72,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ce-dpp"
@@ -23271,6 +23536,11 @@
           {
             "href": "https://api.w3.org/users/hocnfcz4clk4g4ckg0ssc0c80og44ws",
             "title": "Morgan Rody",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/fxx4hfxikf4k0o4wws4cskosg0oo8c8",
+            "title": "Thomas ROEDDING",
             "former": false
           },
           {
@@ -26892,13 +27162,13 @@
     }
   },
   "https://api.w3.org/groups/cg/colorweb/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:32:19 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:14 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 62,
+      "total": 63,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/colorweb"
@@ -27151,6 +27421,10 @@
           {
             "href": "https://api.w3.org/participations/49579",
             "title": "a11y.es"
+          },
+          {
+            "href": "https://api.w3.org/participations/49957",
+            "title": "Insight Adv Ltd"
           }
         ],
         "self": {
@@ -27166,13 +27440,13 @@
     }
   },
   "https://api.w3.org/groups/cg/colorweb/users": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:32:19 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:15 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 82,
+      "total": 83,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/colorweb"
@@ -27381,6 +27655,11 @@
           {
             "href": "https://api.w3.org/users/96xrncilmkw80kw0occ8gokww48cg8g",
             "title": "Marc Mahy",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/lxwmsz4xacggwcccowo4sgo4goc8sgw",
+            "title": "Umberto Mazza",
             "former": false
           },
           {
@@ -28229,13 +28508,13 @@
     }
   },
   "https://api.w3.org/groups/cg/credentials/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:44 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:16 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 598,
+      "limit": 602,
       "pages": 1,
-      "total": 598,
+      "total": 602,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/credentials"
@@ -28516,10 +28795,6 @@
           {
             "href": "https://api.w3.org/participations/24380",
             "title": "OpenLink Software Inc."
-          },
-          {
-            "href": "https://api.w3.org/participations/24600",
-            "title": "Tieto"
           },
           {
             "href": "https://api.w3.org/participations/24638",
@@ -30632,6 +30907,26 @@
           {
             "href": "https://api.w3.org/participations/49666",
             "title": "hangel (Social Business Global)"
+          },
+          {
+            "href": "https://api.w3.org/participations/49924",
+            "title": "Arunbh Yashaswi"
+          },
+          {
+            "href": "https://api.w3.org/participations/49926",
+            "title": "Ramprasad Gaddam"
+          },
+          {
+            "href": "https://api.w3.org/participations/49970",
+            "title": "yanfeng liu"
+          },
+          {
+            "href": "https://api.w3.org/participations/50000",
+            "title": "Aunatron Systems Limited"
+          },
+          {
+            "href": "https://api.w3.org/participations/50003",
+            "title": "Narravero GmbH"
           }
         ],
         "self": {
@@ -30647,13 +30942,13 @@
     }
   },
   "https://api.w3.org/groups/cg/credentials/users": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:47 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:18 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 642,
+      "limit": 645,
       "pages": 1,
-      "total": 642,
+      "total": 645,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/credentials"
@@ -32085,11 +32380,6 @@
             "former": false
           },
           {
-            "href": "https://api.w3.org/users/fnq8wbt2e4o4c8wkkkc8okooscc08s",
-            "title": "Antti Kettunen",
-            "former": false
-          },
-          {
             "href": "https://api.w3.org/users/jkd8qcm5j6okccgg04gw0g0cw8kcgk",
             "title": "Padmasheela Kiiskilä",
             "former": false
@@ -32372,6 +32662,11 @@
           {
             "href": "https://api.w3.org/users/4z31xy2bpy80sg08oko088ggwk84ww0",
             "title": "Hu Liu",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -32830,6 +33125,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/hefok73n7tsgckkww0s880c04w0g44w",
+            "title": "Kelvin Peprah",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/acsg706je94ok804gwcskk4g4kgokkw",
             "title": "Brenda Perea",
             "former": false
@@ -33042,6 +33342,11 @@
           {
             "href": "https://api.w3.org/users/1a077kkpbhmskkk0cckosw8s48s000o",
             "title": "Kiara Robles",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/fxx4hfxikf4k0o4wws4cskosg0oo8c8",
+            "title": "Thomas ROEDDING",
             "former": false
           },
           {
@@ -33797,6 +34102,11 @@
           {
             "href": "https://api.w3.org/users/qno5gnvvkb48084s88sw8wcwk4004gk",
             "title": "Rachel Yager",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/69yk6yc4c8g8cc8ssoskcc44o0sk0w4",
+            "title": "Arunbh Yashaswi",
             "former": false
           },
           {
@@ -38116,13 +38426,13 @@
     }
   },
   "https://api.w3.org/groups/cg/design-tokens/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:46:24 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:28 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 511,
+      "limit": 513,
       "pages": 1,
-      "total": 511,
+      "total": 513,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/design-tokens"
@@ -40171,6 +40481,14 @@
           {
             "href": "https://api.w3.org/participations/49687",
             "title": "Ragdan Abdulbaqi"
+          },
+          {
+            "href": "https://api.w3.org/participations/49951",
+            "title": "Insight Adv Ltd"
+          },
+          {
+            "href": "https://api.w3.org/participations/50010",
+            "title": "Sohier Lotfy"
           }
         ],
         "self": {
@@ -40186,13 +40504,13 @@
     }
   },
   "https://api.w3.org/groups/cg/design-tokens/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:46:26 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:30 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 555,
+      "limit": 557,
       "pages": 1,
-      "total": 555,
+      "total": 557,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/design-tokens"
@@ -41639,6 +41957,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/62au01r2oxs0g8g0gs4c0ws8koswk0g",
+            "title": "Sohier Lotfy",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/koifhvc4z80cgoscw4okwkocgowsswg",
             "title": "Evan Lovely",
             "former": false
@@ -41691,6 +42014,11 @@
           {
             "href": "https://api.w3.org/users/gmmo9lvuwo0ksgo04c084goocc4sckg",
             "title": "Ayesha Mazumdar",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/lxwmsz4xacggwcccowo4sgo4goc8sgw",
+            "title": "Umberto Mazza",
             "former": false
           },
           {
@@ -43025,13 +43353,13 @@
     }
   },
   "https://api.w3.org/groups/cg/designsystemdocs/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:10 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:28 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 56,
+      "total": 57,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/designsystemdocs"
@@ -43260,6 +43588,10 @@
           {
             "href": "https://api.w3.org/participations/49916",
             "title": "Pavol Hudran"
+          },
+          {
+            "href": "https://api.w3.org/participations/49975",
+            "title": "Federal Office of Information Technology, Systems and Telecommunication FOITT"
           }
         ],
         "self": {
@@ -43275,13 +43607,13 @@
     }
   },
   "https://api.w3.org/groups/cg/designsystemdocs/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:10 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:28 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 60,
+      "total": 61,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/designsystemdocs"
@@ -43580,6 +43912,11 @@
           {
             "href": "https://api.w3.org/users/idby7myn88gss4kcggs848oko4w80k8",
             "title": "Peter Viskup",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/1bvvm7zwuvvo4sw0kogk4owcs8c4k0k",
+            "title": "Max Werner",
             "former": false
           },
           {
@@ -44415,13 +44752,13 @@
     }
   },
   "https://api.w3.org/groups/cg/dpvcg/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:26 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 120,
+      "total": 122,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/dpvcg"
@@ -44906,6 +45243,14 @@
           {
             "href": "https://api.w3.org/participations/49845",
             "title": "Bassma Almefgaie"
+          },
+          {
+            "href": "https://api.w3.org/participations/49930",
+            "title": "András Járó"
+          },
+          {
+            "href": "https://api.w3.org/participations/50007",
+            "title": "TITAN Capital Forensics LLC"
           }
         ],
         "self": {
@@ -44921,13 +45266,13 @@
     }
   },
   "https://api.w3.org/groups/cg/dpvcg/users": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:10:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:26 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 127,
+      "total": 129,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/dpvcg"
@@ -45154,6 +45499,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/a76s3qb59mw4ccs8ww8ocg4k0o0g808",
+            "title": "Shady Ismail",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/738f0cjslfs4gww440sw4ocwos08so0",
             "title": "Rudy Jacob",
             "former": false
@@ -45171,6 +45521,11 @@
           {
             "href": "https://api.w3.org/users/l4ycqhslwj4swc8wo8wsko4wwwwoows",
             "title": "Timo Jakobi",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/5j9p8rvcf9c0k4skwws4kokoocwgw0",
+            "title": "András Járó",
             "former": false
           },
           {
@@ -54916,13 +55271,13 @@
     }
   },
   "https://api.w3.org/groups/cg/gpu/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:23 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:42 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 316,
+      "total": 317,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/gpu"
@@ -55696,6 +56051,11 @@
           {
             "href": "https://api.w3.org/users/4h7xnh0dldes0c8k8owc8k0w8sogocw",
             "title": "Anssi Kostiainen",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/knp34jb9hfk0wsgsoc08cgg8c4k4048",
+            "title": "Felix Krall",
             "former": false
           },
           {
@@ -57592,13 +57952,13 @@
     }
   },
   "https://api.w3.org/groups/cg/holon/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:26 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:44 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 107,
+      "total": 106,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/holon"
@@ -57937,10 +58297,6 @@
             "title": "Gaetan Belbéoc'h"
           },
           {
-            "href": "https://api.w3.org/participations/49522",
-            "title": "Doug Warren"
-          },
-          {
             "href": "https://api.w3.org/participations/49524",
             "title": "Cloudsome"
           },
@@ -58046,13 +58402,13 @@
     }
   },
   "https://api.w3.org/groups/cg/holon/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:26 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:45 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 108,
+      "total": 107,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/holon"
@@ -58551,11 +58907,6 @@
           {
             "href": "https://api.w3.org/users/l12cbqmimuoow0ssgg0cc00kgs0o88k",
             "title": "Mike Warner",
-            "former": false
-          },
-          {
-            "href": "https://api.w3.org/users/maz0mgdn6tc4ccg8k4okg4k8k8ss000",
-            "title": "Doug Warren",
             "former": false
           },
           {
@@ -60019,13 +60370,13 @@
     }
   },
   "https://api.w3.org/groups/cg/immersive-web/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:46:41 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:46 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 258,
+      "total": 259,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/immersive-web"
@@ -61062,6 +61413,10 @@
           {
             "href": "https://api.w3.org/participations/49696",
             "title": "EchoSystems AI Studios"
+          },
+          {
+            "href": "https://api.w3.org/participations/49969",
+            "title": "3D-CC / DNS Consult"
           }
         ],
         "self": {
@@ -61077,13 +61432,13 @@
     }
   },
   "https://api.w3.org/groups/cg/immersive-web/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:28 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:46 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 307,
+      "total": 308,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/immersive-web"
@@ -62002,6 +62357,11 @@
           {
             "href": "https://api.w3.org/users/qs9psqp1sn4wgw00s4wk8g4gskwggo4",
             "title": "Christopher Meyer",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/afqn4cur9s00kg4kc4gsgo0wok4ggkc",
+            "title": "Lutz Moehr",
             "former": false
           },
           {
@@ -67689,13 +68049,13 @@
     }
   },
   "https://api.w3.org/groups/cg/lbd/participations": {
-    "fetchedAt": "Sun, 06 Sep 2026 03:18:56 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 216,
+      "total": 217,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/lbd"
@@ -68564,6 +68924,10 @@
           {
             "href": "https://api.w3.org/participations/49060",
             "title": "Arne Martensen"
+          },
+          {
+            "href": "https://api.w3.org/participations/49933",
+            "title": "Built Environment AI Initiative"
           }
         ],
         "self": {
@@ -68579,13 +68943,13 @@
     }
   },
   "https://api.w3.org/groups/cg/lbd/users": {
-    "fetchedAt": "Sun, 06 Sep 2026 03:18:56 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 259,
+      "total": 260,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/lbd"
@@ -68994,6 +69358,11 @@
           {
             "href": "https://api.w3.org/users/fxmk7o35u3so0sgcs04g0wsg084k4w0",
             "title": "Hannah Görigk",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/5nsc4qjrr8cg48wc404w44w4g0ks0wo",
+            "title": "BESSAI Hadjer",
             "former": false
           },
           {
@@ -78962,13 +79331,13 @@
     }
   },
   "https://api.w3.org/groups/cg/nordic-accessibility/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:00 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:05 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 46,
+      "total": 47,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/nordic-accessibility"
@@ -79157,6 +79526,10 @@
           {
             "href": "https://api.w3.org/participations/49682",
             "title": "Nexer Digital"
+          },
+          {
+            "href": "https://api.w3.org/participations/50012",
+            "title": "Sara Ringkow Petersen"
           }
         ],
         "self": {
@@ -79172,13 +79545,13 @@
     }
   },
   "https://api.w3.org/groups/cg/nordic-accessibility/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:00 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:05 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 50,
+      "total": 51,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/nordic-accessibility"
@@ -79377,6 +79750,11 @@
           {
             "href": "https://api.w3.org/users/hrdlgwwl1k0g0c0kk004c0osggs04ko",
             "title": "Maja Karin Reichenberg",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/8grjn9jcjocg4ckwocsko88wg008c40",
+            "title": "Sara Ringkow Petersen",
             "former": false
           },
           {
@@ -80108,13 +80486,13 @@
     }
   },
   "https://api.w3.org/groups/cg/oasis/participations": {
-    "fetchedAt": "Sun, 07 Jun 2026 04:02:56 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:09 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 21,
+      "total": 22,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/oasis"
@@ -80203,6 +80581,10 @@
           {
             "href": "https://api.w3.org/participations/46936",
             "title": "Technische Universitaet Berlin"
+          },
+          {
+            "href": "https://api.w3.org/participations/49994",
+            "title": "William Paulton"
           }
         ],
         "self": {
@@ -80218,13 +80600,13 @@
     }
   },
   "https://api.w3.org/groups/cg/oasis/users": {
-    "fetchedAt": "Sun, 07 Jun 2026 04:02:57 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:09 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 23,
+      "total": 24,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/oasis"
@@ -80316,6 +80698,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/gkhnbs0kdao8owgowswgwk80c4484ko",
+            "title": "William Paulton",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/bt5q8xo8uvsc8k8wwkckssko088ocwk",
             "title": "Erika Pennisi",
             "former": false
@@ -80397,13 +80784,13 @@
     }
   },
   "https://api.w3.org/groups/cg/odrl/participations": {
-    "fetchedAt": "Sun, 18 Oct 2026 03:23:57 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:07 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 78,
+      "total": 79,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/odrl"
@@ -80720,6 +81107,10 @@
           {
             "href": "https://api.w3.org/participations/49460",
             "title": "Leiden University Medical Center"
+          },
+          {
+            "href": "https://api.w3.org/participations/49989",
+            "title": "Joakim Eklund"
           }
         ],
         "self": {
@@ -80735,13 +81126,13 @@
     }
   },
   "https://api.w3.org/groups/cg/odrl/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:49 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:07 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 89,
+      "total": 90,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/odrl"
@@ -80855,6 +81246,11 @@
           {
             "href": "https://api.w3.org/users/aro9kkehnsgskwoc80wg88socsos8c8",
             "title": "Jim Earley",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/b3o9elyv600kcsscskcsk4sskc0k84c",
+            "title": "Joakim Eklund",
             "former": false
           },
           {
@@ -84356,13 +84752,13 @@
     }
   },
   "https://api.w3.org/groups/cg/open-ui/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:52 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:11 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 197,
+      "total": 198,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/open-ui"
@@ -85116,6 +85512,11 @@
           {
             "href": "https://api.w3.org/users/ccxkepst6pkw84g8w8w8owsg4sc80gg",
             "title": "Robert Snow",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/9m20e0kyuts8ssk4o8cw44ccooc4040",
+            "title": "Ana Sollano Kim",
             "former": false
           },
           {
@@ -101113,13 +101514,13 @@
     }
   },
   "https://api.w3.org/groups/cg/rumcg/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:08 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:26 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 70,
+      "total": 71,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/rumcg"
@@ -101404,6 +101805,10 @@
           {
             "href": "https://api.w3.org/participations/49899",
             "title": "Palo Alto"
+          },
+          {
+            "href": "https://api.w3.org/participations/49934",
+            "title": "Basicrum"
           }
         ],
         "self": {
@@ -101419,13 +101824,13 @@
     }
   },
   "https://api.w3.org/groups/cg/rumcg/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:08 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:26 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 90,
+      "total": 91,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/rumcg"
@@ -101802,6 +102207,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/a4idao6n1s84s80okk8wg04swg80kco",
+            "title": "Tsvetan Stoychev",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/1tmux90u1xeswsoww08g0swkwg44cws",
             "title": "Drit Suljoti",
             "former": false
@@ -101933,13 +102343,13 @@
     }
   },
   "https://api.w3.org/groups/cg/s-agent-comm/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:12:09 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:37 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 21,
+      "total": 23,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/s-agent-comm"
@@ -102028,6 +102438,14 @@
           {
             "href": "https://api.w3.org/participations/49791",
             "title": "Technische Universitaet Berlin"
+          },
+          {
+            "href": "https://api.w3.org/participations/49993",
+            "title": "William Paulton"
+          },
+          {
+            "href": "https://api.w3.org/participations/50015",
+            "title": "Dataminr"
           }
         ],
         "self": {
@@ -102043,13 +102461,13 @@
     }
   },
   "https://api.w3.org/groups/cg/s-agent-comm/users": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:12:09 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:37 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 21,
+      "total": 23,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/s-agent-comm"
@@ -102096,6 +102514,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/jft7g4pxunksk4sgoc8cowog48w0gcw",
+            "title": "Jeff Gentes",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/3f9vesj65kmc8cgkg00ggg0848s4400",
             "title": "Aaron Grego",
             "former": false
@@ -102138,6 +102561,11 @@
           {
             "href": "https://api.w3.org/users/dx1ftmw5u28ssk8sgg4wwc0gg0s8cgk",
             "title": "John O'Hare",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/gkhnbs0kdao8owgowswgwk80c4484ko",
+            "title": "William Paulton",
             "former": false
           },
           {
@@ -121612,13 +122040,13 @@
     }
   },
   "https://api.w3.org/groups/cg/threats-and-harms/participations": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:51:19 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:48 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 15,
+      "total": 17,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/threats-and-harms"
@@ -121683,6 +122111,14 @@
           {
             "href": "https://api.w3.org/participations/49745",
             "title": "Rob van Eijk"
+          },
+          {
+            "href": "https://api.w3.org/participations/49948",
+            "title": "Lola Odelola"
+          },
+          {
+            "href": "https://api.w3.org/participations/50011",
+            "title": "Dataout Foundation"
           }
         ],
         "self": {
@@ -121698,13 +122134,13 @@
     }
   },
   "https://api.w3.org/groups/cg/threats-and-harms/users": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:51:20 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 17,
+      "total": 19,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/threats-and-harms"
@@ -121753,6 +122189,16 @@
           {
             "href": "https://api.w3.org/users/t0mrzlc2e0gsswwwgo0cg0o48k0os00",
             "title": "Beckett LeClair",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/ewziecgvd9ss400ow0o8ck8ksk0kkgc",
+            "title": "Andrei Nesterov",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/3eujllasn6ec0wc4gk4408gcko4g4ws",
+            "title": "Lola Odelola",
             "former": false
           },
           {
@@ -123783,13 +124229,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ucm/participations": {
-    "fetchedAt": "Sun, 16 Aug 2026 01:21:22 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:51 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 8,
+      "total": 9,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ucm"
@@ -123826,6 +124272,10 @@
           {
             "href": "https://api.w3.org/participations/48637",
             "title": "Sándor Árpád Csapai"
+          },
+          {
+            "href": "https://api.w3.org/participations/49977",
+            "title": "Jerry Hall"
           }
         ],
         "self": {
@@ -123841,13 +124291,13 @@
     }
   },
   "https://api.w3.org/groups/cg/ucm/users": {
-    "fetchedAt": "Sun, 16 Aug 2026 01:21:22 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:51 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 8,
+      "total": 9,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/ucm"
@@ -123866,6 +124316,11 @@
           {
             "href": "https://api.w3.org/users/j7qz0binb4g8og4c4gwoo44wwc8goco",
             "title": "Natacha Fernandez",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/8i3t0kngwbokgsocko0cwc8k8oowwgk",
+            "title": "Jerry Hall",
             "former": false
           },
           {
@@ -124695,13 +125150,13 @@
     }
   },
   "https://api.w3.org/groups/cg/vc-haip/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:25 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 11,
+      "total": 28,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/vc-haip"
@@ -124750,6 +125205,74 @@
           {
             "href": "https://api.w3.org/participations/49922",
             "title": "Bo Harald"
+          },
+          {
+            "href": "https://api.w3.org/participations/49925",
+            "title": "benelog GmbH & Co. KG"
+          },
+          {
+            "href": "https://api.w3.org/participations/49935",
+            "title": "Agion"
+          },
+          {
+            "href": "https://api.w3.org/participations/49942",
+            "title": "Veridient"
+          },
+          {
+            "href": "https://api.w3.org/participations/49943",
+            "title": "Steffen Schwalm"
+          },
+          {
+            "href": "https://api.w3.org/participations/49944",
+            "title": "Lucas Johnson"
+          },
+          {
+            "href": "https://api.w3.org/participations/49949",
+            "title": "GS1"
+          },
+          {
+            "href": "https://api.w3.org/participations/49955",
+            "title": "Federico Justus Denkena"
+          },
+          {
+            "href": "https://api.w3.org/participations/49956",
+            "title": "Universitat Politècnica de Catalunya"
+          },
+          {
+            "href": "https://api.w3.org/participations/49958",
+            "title": "Impierce Technologies B.V."
+          },
+          {
+            "href": "https://api.w3.org/participations/49965",
+            "title": "Cordina Platforms"
+          },
+          {
+            "href": "https://api.w3.org/participations/49978",
+            "title": "Ubora Data Strategy SARL"
+          },
+          {
+            "href": "https://api.w3.org/participations/49988",
+            "title": "Colegio de Registradores"
+          },
+          {
+            "href": "https://api.w3.org/participations/49991",
+            "title": "Bundesanzeiger Verlag GmbH"
+          },
+          {
+            "href": "https://api.w3.org/participations/49997",
+            "title": "Signatu AS"
+          },
+          {
+            "href": "https://api.w3.org/participations/49998",
+            "title": "Ricardo Bochnia"
+          },
+          {
+            "href": "https://api.w3.org/participations/50005",
+            "title": "Siemens AG"
+          },
+          {
+            "href": "https://api.w3.org/participations/50006",
+            "title": "Jean-Noël Schilling"
           }
         ],
         "self": {
@@ -124765,26 +125288,61 @@
     }
   },
   "https://api.w3.org/groups/cg/vc-haip/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:29:25 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:58:43 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 13,
+      "total": 32,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/vc-haip"
         },
         "users": [
           {
+            "href": "https://api.w3.org/users/p2ehtfs2zsgos880kgso4sosswkows",
+            "title": "Phil Archer",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/j1c3tj60hrwcoss8gg4kc0kc8o4ggoc",
             "title": "Lluís Alfons Ariño Martin",
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/p6uw0a0gcxcs80kgsc8kkggs0wg080o",
+            "title": "Ricardo Bochnia",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/cf2od603kd4c4k840w8kokgsowc488o",
+            "title": "Sven Böckelmann",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/74ok6j86y0g8sgow8k8wk8s0k404skk",
+            "title": "Juan Carlos Cruellas",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/rtw9b1rj4n44wc8800ccc08s8w8k8w8",
             "title": "Samman Das",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/igp11evk3j4k8okk0okkkgg4kswckco",
+            "title": "Louise de Laat",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/8dtw4j959qsckkoow4k0sccoc8sg440",
+            "title": "Jaime Delgado",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/t2x2a9j62tc484o8s04048w8c48s80g",
+            "title": "Federico Justus Denkena",
             "former": false
           },
           {
@@ -124818,8 +125376,38 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/hmy2v3qcfw0s8kso0gwcko08g4gkg8o",
+            "title": "Lucas Johnson",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/fnq8wbt2e4o4c8wkkkc8okooscc08s",
+            "title": "Antti Kettunen",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/eimy64snctckg0o88840sg8cwscs40g",
+            "title": "Jean-Marc Klopfenstein",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/kt1pe0mopqoc84k08so80c80scgos40",
             "title": "Ronald Koenig",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/4m0zrl8lrg8w0kkco0sw0ooso4ogw4w",
+            "title": "Georg Philip Krog",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/o6lefj3ukn40sc8wgcwk8gko0o48kgw",
+            "title": "Luis Lahoz",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/eabezc29lk8oo40480os8k4scsc4ws0",
+            "title": "Daniel Mader",
             "former": false
           },
           {
@@ -124828,8 +125416,38 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/vtvv80ccaiowkk4gwgskkk0cc4w044",
+            "title": "Jean-Noël Schilling",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/kzkkmvtvk9sk40cww8o4gocowg44sgw",
+            "title": "Steffen Schwalm",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/7n81i8zewjs44cwk0wco0g0oc0sgs8w",
+            "title": "Saad Bin Shams",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/cmf6uaihe5kocc8g444wk48k4c84sgo",
+            "title": "Nick Smith",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/rje5yo5cik0sc4ccwkogwcckcc0oogo",
             "title": "Carsten Stöcker",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/mcqu4c4h55wwgwwoks488c8gcccskwc",
+            "title": "Niranjana Subrahmanyam",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/a7ls4oziulss0ss0soc8gso040kc44g",
+            "title": "Eevamaija Virtanen",
             "former": false
           },
           {
@@ -125601,14 +126219,14 @@
     }
   },
   "https://api.w3.org/groups/cg/w3c-open-source-program": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:34:02 GMT",
-    "lastModified": "Wed, 21 Oct 2026 14:31:30 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:55 GMT",
+    "lastModified": "Tue, 24 Nov 2026 14:40:22 GMT",
     "data": {
       "id": 180536,
       "name": "W3C Open Source Program Community Group",
       "is_closed": false,
       "creation-date": "2026-10-21",
-      "description": "<p>In September 2026, W3C <a href=\"https://www.w3.org/blog/2026/w3c-launches-first-pilot-of-program-to-support-open-source-projects/\">announced</a> a first pilot project for a new Open Source Program. </p>\n\n<p>The mission of the W3C Open Source Program Community Group is to manage the next phase of growth of a W3C Open Source Program.\nThis Community Group will study what is needed to create a scalable W3C Open Source Program, focusing on program governance, operations, and liaisons, and developing a clear project lifecycle description. </p>\n\n<p>The group has a goal for W3C to launch a full Open Source Program by mid-2028, after which the expectation is that this Community Group would be replaced by a governing body (and therefore archived).</p>\n\n<p>This group will not publish Specifications.</p>",
+      "description": "<p>In September 2026, W3C <a href=\"https://www.w3.org/blog/2026/w3c-launches-first-pilot-of-program-to-support-open-source-projects/\">announced</a> a first pilot project for a new Open Source Program. </p>\n\n<p>The mission of the W3C Open Source Program Community Group is to manage the next phase of growth of a W3C Open Source Program.\nThis Community Group will study what is needed to create a scalable W3C Open Source Program, focusing on program governance, operations, and liaisons, and developing a clear project lifecycle description. </p>\n\n<p>The group has a goal for W3C to launch a full Open Source Program by mid-2028, after which the expectation is that this Community Group would be replaced by a governing body (and therefore archived).</p>\n\n<p>See the <a href=\"https://github.com/w3c-oss/open-source-program/blob/main/cg/charter.md\">Community Group charter</a> for more information. This group will not publish Specifications.</p>",
       "shortname": "w3c-open-source-program",
       "spec-publisher": false,
       "discr": "w3cgroup",
@@ -125639,13 +126257,13 @@
     }
   },
   "https://api.w3.org/groups/cg/w3c-open-source-program/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:37 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 24,
+      "total": 25,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/w3c-open-source-program"
@@ -125746,6 +126364,10 @@
           {
             "href": "https://api.w3.org/participations/49875",
             "title": "Raj kumar nunna"
+          },
+          {
+            "href": "https://api.w3.org/participations/49946",
+            "title": "Sylvia Cadena"
           }
         ],
         "self": {
@@ -125761,13 +126383,13 @@
     }
   },
   "https://api.w3.org/groups/cg/w3c-open-source-program/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:37 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 25,
+      "total": 26,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/w3c-open-source-program"
@@ -125786,6 +126408,11 @@
           {
             "href": "https://api.w3.org/users/pl07szdohq84s4wsk0oscswo0ow0ckg",
             "title": "Dan Brickley",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/pv00ms6vamss8ssgcwks8o0gggk4wog",
+            "title": "Sylvia Cadena",
             "former": false
           },
           {
@@ -133057,13 +133684,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webassembly/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:57 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:17 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 1513,
+      "limit": 1515,
       "pages": 1,
-      "total": 1513,
+      "total": 1515,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webassembly"
@@ -135498,10 +136125,6 @@
             "title": "Dominik Fleischmann"
           },
           {
-            "href": "https://api.w3.org/participations/22221",
-            "title": "Vasile Cristian Gherghel"
-          },
-          {
             "href": "https://api.w3.org/participations/22248",
             "title": "irisate"
           },
@@ -136216,10 +136839,6 @@
           {
             "href": "https://api.w3.org/participations/25674",
             "title": "Lijo Joseph"
-          },
-          {
-            "href": "https://api.w3.org/participations/25712",
-            "title": "Romario Maxwell"
           },
           {
             "href": "https://api.w3.org/participations/25724",
@@ -139120,6 +139739,22 @@
           {
             "href": "https://api.w3.org/participations/49900",
             "title": "Dhruthan M N"
+          },
+          {
+            "href": "https://api.w3.org/participations/49936",
+            "title": "YiYing He"
+          },
+          {
+            "href": "https://api.w3.org/participations/49966",
+            "title": "Endava"
+          },
+          {
+            "href": "https://api.w3.org/participations/50008",
+            "title": "TITAN Capital Forensics LLC"
+          },
+          {
+            "href": "https://api.w3.org/participations/50014",
+            "title": "Favour Adeyemo"
           }
         ],
         "self": {
@@ -139135,13 +139770,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webassembly/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:31:09 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:28 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 1755,
+      "limit": 1757,
       "pages": 1,
-      "total": 1755,
+      "total": 1757,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webassembly"
@@ -139185,6 +139820,11 @@
           {
             "href": "https://api.w3.org/users/5amoxhf6ocwscc04w4sc4gscog8swko",
             "title": "Robert Adams",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/6jr4qo1k5nk0ockcwws84okg4wk440o",
+            "title": "Favour Adeyemo",
             "former": false
           },
           {
@@ -141763,11 +142403,6 @@
             "former": false
           },
           {
-            "href": "https://api.w3.org/users/18k3vybyb8u8sogskcoggk84ok0ksk",
-            "title": "Vasile Cristian Gherghel",
-            "former": false
-          },
-          {
             "href": "https://api.w3.org/users/8bs8rptly6g4wwgw8kc00s8kogwowww",
             "title": "Marius Gherghief",
             "former": false
@@ -142213,6 +142848,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/jhxkux98ey0o00040k0gk0cggk8coko",
+            "title": "YiYing He",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/sw1v7lyjm2skwgog40c8kwcccoc8ooc",
             "title": "Yong He",
             "former": false
@@ -142570,6 +143210,11 @@
           {
             "href": "https://api.w3.org/users/ji4ftu7o2k0scokco0w4sw44g8ksgwc",
             "title": "Kenichi Ishibashi",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/a76s3qb59mw4ccs8ww8ocg4k0o0g808",
+            "title": "Shady Ismail",
             "former": false
           },
           {
@@ -143980,11 +144625,6 @@
           {
             "href": "https://api.w3.org/users/vfj492flar4okos8www88kc4swkgs8",
             "title": "Cristian Mattarei",
-            "former": false
-          },
-          {
-            "href": "https://api.w3.org/users/e1hict00pag4kck0ko8g4c44wowckkk",
-            "title": "Romario Maxwell",
             "former": false
           },
           {
@@ -145560,6 +146200,11 @@
           {
             "href": "https://api.w3.org/users/7663gxzwii8skksscogskswcogo04w",
             "title": "Steven Roussey",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/l2awwa2401wg0gcgwks44o0c8o80s8g",
+            "title": "Deniz Rovcanin",
             "former": false
           },
           {
@@ -147974,13 +148619,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webcomponents/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:57 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 153,
+      "total": 152,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webcomponents"
@@ -148559,10 +149204,6 @@
             "title": "Pascal Vos"
           },
           {
-            "href": "https://api.w3.org/participations/47656",
-            "title": "HUA CHEN"
-          },
-          {
             "href": "https://api.w3.org/participations/47997",
             "title": "Tugce Tuncay"
           },
@@ -148612,13 +149253,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webcomponents/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:55 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:59:58 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 176,
+      "total": 175,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webcomponents"
@@ -148737,11 +149378,6 @@
           {
             "href": "https://api.w3.org/users/lkoumgv37tw4wsc04wcgwk4wswgs8gw",
             "title": "Rúben Carvalho",
-            "former": false
-          },
-          {
-            "href": "https://api.w3.org/users/gx57guwzvjcogk4g0skwc0gw048wsoo",
-            "title": "HUA CHEN",
             "former": false
           },
           {
@@ -149934,13 +150570,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webdx/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:31:18 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:37 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 123,
+      "total": 125,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webdx"
@@ -149999,6 +150635,11 @@
           {
             "href": "https://api.w3.org/users/qszusslz8dw8o0oooco4oo0s8go4ww4",
             "title": "Daniel Beck",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/mo4soqc33ms08w4wg08cg0wgc40owgk",
+            "title": "Oleg Beletski",
             "former": false
           },
           {
@@ -150124,6 +150765,11 @@
           {
             "href": "https://api.w3.org/users/5k60sj6rplwkwkowcgk4cs0448o08ks",
             "title": "Rafael Gawenda",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/a6xjkqk625ss004ck4o048w0s80k4c8",
+            "title": "Sohan Jyoti Ghosh",
             "former": false
           },
           {
@@ -150613,13 +151259,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webextensions/participations": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:13:10 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:38 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 130,
+      "total": 131,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webextensions"
@@ -151144,6 +151790,10 @@
           {
             "href": "https://api.w3.org/participations/49835",
             "title": "Passbolt"
+          },
+          {
+            "href": "https://api.w3.org/participations/50004",
+            "title": "Nasreen Khannam"
           }
         ],
         "self": {
@@ -151159,13 +151809,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webextensions/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:31:18 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:38 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 204,
+      "total": 205,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webextensions"
@@ -151644,6 +152294,11 @@
           {
             "href": "https://api.w3.org/users/limzvdjr49w4wok444k8okos8so04ko",
             "title": "faiza khan",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/4n0e4hoe3hgkk08kwo8c0844k8o488w",
+            "title": "Nasreen Khannam",
             "former": false
           },
           {
@@ -153121,13 +153776,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webmachinelearning/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:44 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:03 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 233,
+      "total": 237,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webmachinelearning"
@@ -154064,6 +154719,22 @@
           {
             "href": "https://api.w3.org/participations/49920",
             "title": "RankSaga Ltd"
+          },
+          {
+            "href": "https://api.w3.org/participations/49952",
+            "title": "Insight Adv Ltd"
+          },
+          {
+            "href": "https://api.w3.org/participations/49967",
+            "title": "LEONARDO CRUZ"
+          },
+          {
+            "href": "https://api.w3.org/participations/49983",
+            "title": "Spherical Cow Consulting"
+          },
+          {
+            "href": "https://api.w3.org/participations/49985",
+            "title": "Techie Stays"
           }
         ],
         "self": {
@@ -154079,13 +154750,13 @@
     }
   },
   "https://api.w3.org/groups/cg/webmachinelearning/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:44 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:04 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 332,
+      "total": 335,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/webmachinelearning"
@@ -154369,6 +155040,11 @@
           {
             "href": "https://api.w3.org/users/scjpy78momooww0k4sosgss00ckog0s",
             "title": "David Crowe",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/sgy1u0pz8uo88g0sgks008g80sckc84",
+            "title": "LEONARDO CRUZ",
             "former": false
           },
           {
@@ -155007,6 +155683,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/lxwmsz4xacggwcccowo4sgo4goc8sgw",
+            "title": "Umberto Mazza",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/qpmv90guflcsgoocscokooswgw0sc4g",
             "title": "Paul McDaniel",
             "former": false
@@ -155609,6 +156290,11 @@
           {
             "href": "https://api.w3.org/users/gcpqs4dcco0kcc0o08gcw848kckw0c4",
             "title": "Mike Wasserman",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/1l7qa6c6uptwgc0ow0g40gkg4g0wkco",
+            "title": "Rohan Watt",
             "former": false
           },
           {
@@ -157721,13 +158407,13 @@
     }
   },
   "https://api.w3.org/groups/cg/wfcg/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:42 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:01 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 28,
+      "total": 29,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/wfcg"
@@ -157806,6 +158492,11 @@
           {
             "href": "https://api.w3.org/users/9u3ihuc26bk044k0gk4kc8gs8w0cccs",
             "title": "Chris Manson",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/qul234x8b1ckgs8woc0kwccgwook0ck",
+            "title": "Michal Mocny",
             "former": false
           },
           {
@@ -157925,13 +158616,13 @@
     }
   },
   "https://api.w3.org/groups/cg/wica/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:58 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:03 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 35,
+      "total": 36,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/wica"
@@ -158076,6 +158767,10 @@
           {
             "href": "https://api.w3.org/participations/49570",
             "title": "OneSpan"
+          },
+          {
+            "href": "https://api.w3.org/participations/49938",
+            "title": "Jiangsu Administration Institute"
           }
         ],
         "self": {
@@ -158091,13 +158786,13 @@
     }
   },
   "https://api.w3.org/groups/cg/wica/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:47:59 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:03 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 42,
+      "total": 43,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/wica"
@@ -158196,6 +158891,11 @@
           {
             "href": "https://api.w3.org/users/33ce2rvekkw0ocokkc00sc0c4sccs88",
             "title": "Rene Leveille",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/dj5mghrzyrwos00g80c08c8gkck4k0",
+            "title": "yanfeng liu",
             "former": false
           },
           {
@@ -158365,13 +159065,13 @@
     }
   },
   "https://api.w3.org/groups/cg/wicg/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:49 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:09 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 574,
+      "limit": 575,
       "pages": 1,
-      "total": 574,
+      "total": 575,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/wicg"
@@ -160672,6 +161372,10 @@
           {
             "href": "https://api.w3.org/participations/49796",
             "title": "Aditya Reddy"
+          },
+          {
+            "href": "https://api.w3.org/participations/49927",
+            "title": "Lola Odelola"
           }
         ],
         "self": {
@@ -160687,13 +161391,13 @@
     }
   },
   "https://api.w3.org/groups/cg/wicg/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:30:51 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:00:11 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
-      "limit": 1117,
+      "limit": 1118,
       "pages": 1,
-      "total": 1117,
+      "total": 1118,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/cg/wicg"
@@ -164247,6 +164951,11 @@
           {
             "href": "https://api.w3.org/users/sxqk6eegue8ksgccs4k00o80o440ksw",
             "title": "Subhag Oak",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/3eujllasn6ec0wc4gk4408gcko4g4ws",
+            "title": "Lola Odelola",
             "former": false
           },
           {
@@ -173421,13 +174130,13 @@
     }
   },
   "https://api.w3.org/groups/ig/securepay/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:45:34 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:41 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 82,
+      "total": 83,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/ig/securepay"
@@ -173714,6 +174423,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/khdqfcq9j400sc8g40cow0so44k8oc0",
+            "title": "Shuping Peng",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/1lmgae819xlwwcw88gsc8woc844g0cs",
             "title": "Ashwany Rayu",
             "former": false
@@ -173857,7 +174571,7 @@
     }
   },
   "https://api.w3.org/groups/ig/security": {
-    "fetchedAt": "Sun, 22 Feb 2026 02:13:31 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:37 GMT",
     "lastModified": "Mon, 18 Nov 2024 13:50:57 GMT",
     "data": {
       "id": 49310,
@@ -173906,17 +174620,17 @@
       },
       "type": "interest group",
       "start-date": "2011-09-07",
-      "end-date": "2026-11-18"
+      "end-date": "2027-02-18"
     }
   },
   "https://api.w3.org/groups/ig/security/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:39 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:38 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 29,
+      "total": 30,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/ig/security"
@@ -174037,6 +174751,10 @@
           {
             "href": "https://api.w3.org/participations/49615",
             "title": "Global Cybersecurity Community Forum"
+          },
+          {
+            "href": "https://api.w3.org/participations/49984",
+            "title": "Yuqing Yang"
           }
         ],
         "self": {
@@ -174052,7 +174770,7 @@
     }
   },
   "https://api.w3.org/groups/ig/security/specifications": {
-    "fetchedAt": "Sun, 27 Sep 2026 04:02:47 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:38 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -174077,16 +174795,16 @@
             "title": "Threat Modeling Guide"
           },
           {
-            "href": "https://api.w3.org/specifications/security-disclosure",
-            "title": "W3C Standards Vulnerability Disclosure & Handling Process and Policy"
-          },
-          {
             "href": "https://api.w3.org/specifications/threat-model-decentralized-credentials",
             "title": "Threat Model for Decentralized Credentials"
           },
           {
             "href": "https://api.w3.org/specifications/threat-model-web",
             "title": "Threat Model for the Web"
+          },
+          {
+            "href": "https://api.w3.org/specifications/security-disclosure",
+            "title": "W3C Standards Vulnerability Disclosure & Handling Process and Policy"
           }
         ],
         "self": {
@@ -174102,13 +174820,13 @@
     }
   },
   "https://api.w3.org/groups/ig/security/users": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:45:30 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:38 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 54,
+      "total": 55,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/ig/security"
@@ -174367,6 +175085,11 @@
           {
             "href": "https://api.w3.org/users/px89f7hsmhcc4840k0wg8wo8cwswcgk",
             "title": "John Wilander",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/lrtw1c4uaf44oowkkosc8gkk0ckso4g",
+            "title": "Yuqing Yang",
             "former": false
           },
           {
@@ -175572,13 +176295,13 @@
     }
   },
   "https://api.w3.org/groups/ig/webai/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:23 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:40 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 41,
+      "total": 42,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/ig/webai"
@@ -175747,6 +176470,10 @@
           {
             "href": "https://api.w3.org/participations/49850",
             "title": "Fundacion CTIC"
+          },
+          {
+            "href": "https://api.w3.org/participations/49986",
+            "title": "Global Cybersecurity Community Forum"
           }
         ],
         "self": {
@@ -175786,13 +176513,13 @@
     }
   },
   "https://api.w3.org/groups/ig/webai/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:23 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:40 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 57,
+      "total": 59,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/ig/webai"
@@ -175966,6 +176693,16 @@
           {
             "href": "https://api.w3.org/users/psme0gseabkwc8ckc4o0g0804kcckw8",
             "title": "Parth Patel",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/9z855xr0oagwgwwss4wgg8cs8go80o8",
+            "title": "Suresh Pokharel",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/5edr5yanu7wgo8okckk8040s088cg8w",
+            "title": "Kumar Pudashine",
             "former": false
           },
           {
@@ -176466,7 +177203,7 @@
     }
   },
   "https://api.w3.org/groups/other/tag/specifications": {
-    "fetchedAt": "Sun, 15 Nov 2026 05:13:43 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 06:01:10 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -176543,12 +177280,12 @@
             "title": "User Agents"
           },
           {
-            "href": "https://api.w3.org/specifications/design-principles",
-            "title": "Web Platform Design Principles"
-          },
-          {
             "href": "https://api.w3.org/specifications/societal-impact-questionnaire",
             "title": "Self-Review Questionnaire: Societal Impact"
+          },
+          {
+            "href": "https://api.w3.org/specifications/design-principles",
+            "title": "Web Platform Design Principles"
           }
         ],
         "self": {
@@ -184580,13 +185317,13 @@
     }
   },
   "https://api.w3.org/groups/wg/ag/participations": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:48:22 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:40 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 155,
+      "total": 157,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/ag"
@@ -185211,6 +185948,14 @@
           {
             "href": "https://api.w3.org/participations/49774",
             "title": "Kevin Mc Laughlin"
+          },
+          {
+            "href": "https://api.w3.org/participations/49945",
+            "title": "Erin Evans"
+          },
+          {
+            "href": "https://api.w3.org/participations/49982",
+            "title": "Geri Reid"
           }
         ],
         "self": {
@@ -185372,13 +186117,13 @@
     }
   },
   "https://api.w3.org/groups/wg/ag/users": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:24 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:41 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 282,
+      "total": 284,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/ag"
@@ -185727,6 +186472,11 @@
           {
             "href": "https://api.w3.org/users/cvhk1bhi7v48g884oc04w4os4ogo0oc",
             "title": "Mitchell Evan",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/s680xbwwqhc8oskkkk0ooso84s4o4ck",
+            "title": "Erin Evans",
             "former": false
           },
           {
@@ -186442,6 +187192,11 @@
           {
             "href": "https://api.w3.org/users/ank3bo2xusgkc4o8gsg0gg84kswg4sc",
             "title": "Julie Rawe",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/hoifqy7iu1w0w8g0s4wkw48c0ww4kgg",
+            "title": "Geri Reid",
             "former": false
           },
           {
@@ -189321,13 +190076,13 @@
     }
   },
   "https://api.w3.org/groups/wg/browser-tools-testing/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:29 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:46 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 12,
+      "total": 14,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/browser-tools-testing"
@@ -189380,6 +190135,14 @@
           {
             "href": "https://api.w3.org/participations/49918",
             "title": "Christian Bromann"
+          },
+          {
+            "href": "https://api.w3.org/participations/49976",
+            "title": "Block, Inc."
+          },
+          {
+            "href": "https://api.w3.org/participations/49979",
+            "title": "Bloomberg"
           }
         ],
         "self": {
@@ -190075,13 +190838,13 @@
     }
   },
   "https://api.w3.org/groups/wg/css/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:31 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:48 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 169,
+      "total": 171,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/css"
@@ -190762,6 +191525,14 @@
           {
             "href": "https://api.w3.org/specifications/css-color-4",
             "title": "CSS Color Module Level 4"
+          },
+          {
+            "href": "https://api.w3.org/specifications/filter-effects-2",
+            "title": "Filter Effects Module Level 2"
+          },
+          {
+            "href": "https://api.w3.org/specifications/pointer-animations-1",
+            "title": "Pointer-driven Animations Module Level 1"
           }
         ],
         "self": {
@@ -192342,13 +193113,13 @@
     }
   },
   "https://api.w3.org/groups/wg/data-shapes/participations": {
-    "fetchedAt": "Sun, 18 Oct 2026 03:21:35 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 24,
+      "total": 25,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/data-shapes"
@@ -192449,6 +193220,10 @@
           {
             "href": "https://api.w3.org/participations/49496",
             "title": "Patrick Audley"
+          },
+          {
+            "href": "https://api.w3.org/participations/49987",
+            "title": "Global Cybersecurity Community Forum"
           }
         ],
         "self": {
@@ -192464,7 +193239,7 @@
     }
   },
   "https://api.w3.org/groups/wg/data-shapes/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:33 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:50 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -192497,6 +193272,22 @@
             "title": "SHACL Use Cases and Requirements"
           },
           {
+            "href": "https://api.w3.org/specifications/shacl12-node-expr",
+            "title": "SHACL 1.2 Node Expressions"
+          },
+          {
+            "href": "https://api.w3.org/specifications/shacl12-sparql",
+            "title": "SHACL 1.2 SPARQL-Related Features"
+          },
+          {
+            "href": "https://api.w3.org/specifications/shacl12-ui",
+            "title": "SHACL 1.2 User Interfaces"
+          },
+          {
+            "href": "https://api.w3.org/specifications/shacl12-inference-rules",
+            "title": "SHACL 1.2 Inference Rules"
+          },
+          {
             "href": "https://api.w3.org/specifications/shacl12-profiling",
             "title": "SHACL 1.2 Profiling"
           },
@@ -192507,22 +193298,6 @@
           {
             "href": "https://api.w3.org/specifications/shacl12-core",
             "title": "SHACL 1.2 Core"
-          },
-          {
-            "href": "https://api.w3.org/specifications/shacl12-node-expr",
-            "title": "SHACL 1.2 Node Expressions"
-          },
-          {
-            "href": "https://api.w3.org/specifications/shacl12-inference-rules",
-            "title": "SHACL 1.2 Inference Rules"
-          },
-          {
-            "href": "https://api.w3.org/specifications/shacl12-sparql",
-            "title": "SHACL 1.2 SPARQL-Related Features"
-          },
-          {
-            "href": "https://api.w3.org/specifications/shacl12-ui",
-            "title": "SHACL 1.2 User Interfaces"
           }
         ],
         "self": {
@@ -192538,13 +193313,13 @@
     }
   },
   "https://api.w3.org/groups/wg/data-shapes/users": {
-    "fetchedAt": "Sun, 18 Oct 2026 03:21:35 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:49 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 32,
+      "total": 33,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/data-shapes"
@@ -192658,6 +193433,11 @@
           {
             "href": "https://api.w3.org/users/3e9apd9whhc00cw0wk08k4sksogc88w",
             "title": "Tomasz Pluskiewicz",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/9z855xr0oagwgwwss4wgg8cs8go80o8",
+            "title": "Suresh Pokharel",
             "former": false
           },
           {
@@ -192778,13 +193558,13 @@
     }
   },
   "https://api.w3.org/groups/wg/did/participations": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:34 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:51 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 8,
+      "total": 9,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/did"
@@ -192821,6 +193601,10 @@
           {
             "href": "https://api.w3.org/participations/49886",
             "title": "Atsushi Shimono"
+          },
+          {
+            "href": "https://api.w3.org/participations/50016",
+            "title": "Digital Contract Design"
           }
         ],
         "self": {
@@ -194347,13 +195131,13 @@
     }
   },
   "https://api.w3.org/groups/wg/fedid/participations": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:44:46 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:55 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 51,
+      "total": 52,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/fedid"
@@ -194562,6 +195346,10 @@
           {
             "href": "https://api.w3.org/participations/49685",
             "title": "Common Codes GmbH"
+          },
+          {
+            "href": "https://api.w3.org/participations/49990",
+            "title": "Tara Whalen"
           }
         ],
         "self": {
@@ -194611,13 +195399,13 @@
     }
   },
   "https://api.w3.org/groups/wg/fedid/users": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:48:35 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:56 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 112,
+      "total": 113,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/fedid"
@@ -195144,6 +195932,11 @@
             "former": false
           },
           {
+            "href": "https://api.w3.org/users/c2guld6bmog808ssw8s4gsgwccwg4c4",
+            "title": "Tara Whalen",
+            "former": false
+          },
+          {
             "href": "https://api.w3.org/users/px89f7hsmhcc4840k0wg8wo8cwswcgk",
             "title": "John Wilander",
             "former": false
@@ -195381,7 +196174,7 @@
     }
   },
   "https://api.w3.org/groups/wg/gpu/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:40 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:57 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -195394,12 +196187,12 @@
         },
         "specifications": [
           {
-            "href": "https://api.w3.org/specifications/WGSL",
-            "title": "WebGPU Shading Language"
-          },
-          {
             "href": "https://api.w3.org/specifications/webgpu",
             "title": "WebGPU"
+          },
+          {
+            "href": "https://api.w3.org/specifications/WGSL",
+            "title": "WebGPU Shading Language"
           }
         ],
         "self": {
@@ -196386,7 +197179,7 @@
     }
   },
   "https://api.w3.org/groups/wg/i18n-core/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:43 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:00 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -196541,10 +197334,6 @@
           {
             "href": "https://api.w3.org/specifications/i18n-glossary",
             "title": "Internationalization Glossary"
-          },
-          {
-            "href": "https://api.w3.org/specifications/typography",
-            "title": "Language enablement index"
           },
           {
             "href": "https://api.w3.org/specifications/predefined-counter-styles",
@@ -196805,6 +197594,10 @@
           {
             "href": "https://api.w3.org/specifications/string-search",
             "title": "String Searching"
+          },
+          {
+            "href": "https://api.w3.org/specifications/typography",
+            "title": "Language Enablement Index"
           }
         ],
         "self": {
@@ -197175,7 +197968,7 @@
     }
   },
   "https://api.w3.org/groups/wg/immersive-web/specifications": {
-    "fetchedAt": "Sun, 01 Nov 2026 04:44:50 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:56:59 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -197208,10 +198001,6 @@
             "title": "WebXR Lighting Estimation API Level 1"
           },
           {
-            "href": "https://api.w3.org/specifications/webxrlayers-1",
-            "title": "WebXR Layers API Level 1"
-          },
-          {
             "href": "https://api.w3.org/specifications/webxr-depth-sensing-1",
             "title": "WebXR Depth Sensing Module"
           },
@@ -197222,6 +198011,10 @@
           {
             "href": "https://api.w3.org/specifications/webxr",
             "title": "WebXR Device API"
+          },
+          {
+            "href": "https://api.w3.org/specifications/webxrlayers-1",
+            "title": "WebXR Layers API Level 1"
           }
         ],
         "self": {
@@ -198210,7 +199003,7 @@
     }
   },
   "https://api.w3.org/groups/wg/lws/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:46 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:02 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -198235,10 +199028,6 @@
             "title": "LWS 1.0 Authentication Suite: Self-signed Identity using did:key"
           },
           {
-            "href": "https://api.w3.org/specifications/lws10-core",
-            "title": "Linked Web Storage Protocol 1.0"
-          },
-          {
             "href": "https://api.w3.org/specifications/lws10-authn-openid",
             "title": "LWS 1.0 Authentication Suite: OpenID Connect"
           },
@@ -198249,6 +199038,10 @@
           {
             "href": "https://api.w3.org/specifications/lws10-authn-ssi-cid",
             "title": "LWS 1.0 Authentication Suite: Self-signed Identity using Controlled Identifiers"
+          },
+          {
+            "href": "https://api.w3.org/specifications/lws10-core",
+            "title": "Linked Web Storage Protocol 1.0"
           }
         ],
         "self": {
@@ -199022,7 +199815,7 @@
     }
   },
   "https://api.w3.org/groups/wg/media/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:47 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:04 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -199131,10 +199924,6 @@
             "title": "u-law PCM WebCodecs Registration"
           },
           {
-            "href": "https://api.w3.org/specifications/encrypted-media-2",
-            "title": "Encrypted Media Extensions"
-          },
-          {
             "href": "https://api.w3.org/specifications/media-capabilities",
             "title": "Media Capabilities"
           },
@@ -199177,6 +199966,10 @@
           {
             "href": "https://api.w3.org/specifications/webcodecs",
             "title": "WebCodecs"
+          },
+          {
+            "href": "https://api.w3.org/specifications/encrypted-media-2",
+            "title": "Encrypted Media Extensions"
           }
         ],
         "self": {
@@ -200403,7 +201196,7 @@
     }
   },
   "https://api.w3.org/groups/wg/payments/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:10 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:27 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -200444,10 +201237,6 @@
             "title": "Payment Request API 1.1"
           },
           {
-            "href": "https://api.w3.org/specifications/secure-payment-confirmation",
-            "title": "Secure Payment Confirmation"
-          },
-          {
             "href": "https://api.w3.org/specifications/web-based-payment-handler",
             "title": "Web-based Payment Handler API"
           },
@@ -200458,6 +201247,10 @@
           {
             "href": "https://api.w3.org/specifications/payment-method-id",
             "title": "Payment Method Identifiers"
+          },
+          {
+            "href": "https://api.w3.org/specifications/secure-payment-confirmation",
+            "title": "Secure Payment Confirmation"
           }
         ],
         "self": {
@@ -203471,7 +204264,7 @@
     }
   },
   "https://api.w3.org/groups/wg/rdf-star/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:27:54 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:11 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -203512,20 +204305,8 @@
             "title": "RDF 1.2 XML Syntax"
           },
           {
-            "href": "https://api.w3.org/specifications/rdf12-n-triples",
-            "title": "RDF 1.2 N-Triples"
-          },
-          {
             "href": "https://api.w3.org/specifications/rdf12-turtle",
             "title": "RDF 1.2 Turtle"
-          },
-          {
-            "href": "https://api.w3.org/specifications/rdf12-schema",
-            "title": "RDF 1.2 Schema"
-          },
-          {
-            "href": "https://api.w3.org/specifications/rdf12-trig",
-            "title": "RDF 1.2 TriG"
           },
           {
             "href": "https://api.w3.org/specifications/rdf12-concepts",
@@ -203534,10 +204315,6 @@
           {
             "href": "https://api.w3.org/specifications/sparql12-service-description",
             "title": "SPARQL 1.2 Service Description"
-          },
-          {
-            "href": "https://api.w3.org/specifications/sparql12-update",
-            "title": "SPARQL 1.2 Update"
           },
           {
             "href": "https://api.w3.org/specifications/sparql12-graph-store-protocol",
@@ -203570,6 +204347,22 @@
           {
             "href": "https://api.w3.org/specifications/rdf12-n-quads",
             "title": "RDF 1.2 N-Quads"
+          },
+          {
+            "href": "https://api.w3.org/specifications/rdf12-n-triples",
+            "title": "RDF 1.2 N-Triples"
+          },
+          {
+            "href": "https://api.w3.org/specifications/rdf12-schema",
+            "title": "RDF 1.2 Schema"
+          },
+          {
+            "href": "https://api.w3.org/specifications/sparql12-update",
+            "title": "SPARQL 1.2 Update"
+          },
+          {
+            "href": "https://api.w3.org/specifications/rdf12-trig",
+            "title": "RDF 1.2 TriG"
           }
         ],
         "self": {
@@ -206061,7 +206854,7 @@
     }
   },
   "https://api.w3.org/groups/wg/vc/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:01 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:18 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -206154,10 +206947,6 @@
             "title": "Data Integrity ECDSA Cryptosuites v1.1"
           },
           {
-            "href": "https://api.w3.org/specifications/vc-data-model-threat-model-2.1",
-            "title": "Verifiable Credentials Data Model Threat Model v2.1"
-          },
-          {
             "href": "https://api.w3.org/specifications/vc-data-integrity-threat-model-1.1",
             "title": "Data Integrity Threat Model v1.1"
           },
@@ -206194,20 +206983,24 @@
             "title": "Bitstring Status List v1.1"
           },
           {
-            "href": "https://api.w3.org/specifications/vc-recognized-entities-1.0",
-            "title": "Recognized Entities v1.0"
-          },
-          {
-            "href": "https://api.w3.org/specifications/vc-recognized-entities-threat-model-1.0",
-            "title": "Recognized Entities Threat Model v1.0"
+            "href": "https://api.w3.org/specifications/vcalm-1.0",
+            "title": "VCALM v1.0"
           },
           {
             "href": "https://api.w3.org/specifications/vc-data-integrity-1.1",
             "title": "Verifiable Credential Data Integrity 1.1"
           },
           {
-            "href": "https://api.w3.org/specifications/vcalm-1.0",
-            "title": "VCALM v1.0"
+            "href": "https://api.w3.org/specifications/vc-data-model-threat-model-2.1",
+            "title": "Verifiable Credentials Data Model Threat Model v2.1"
+          },
+          {
+            "href": "https://api.w3.org/specifications/vc-recognized-entities-1.0",
+            "title": "Recognized Entities v1.0"
+          },
+          {
+            "href": "https://api.w3.org/specifications/vc-recognized-entities-threat-model-1.0",
+            "title": "Recognized Entities Threat Model v1.0"
           }
         ],
         "self": {
@@ -207392,7 +208185,7 @@
     }
   },
   "https://api.w3.org/groups/wg/webapps/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:04 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:21 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -207461,14 +208254,6 @@
             "title": "Web Locks API"
           },
           {
-            "href": "https://api.w3.org/specifications/FileAPI",
-            "title": "File API"
-          },
-          {
-            "href": "https://api.w3.org/specifications/service-workers",
-            "title": "Service Workers Nightly"
-          },
-          {
             "href": "https://api.w3.org/specifications/appmanifest",
             "title": "Web Application Manifest"
           },
@@ -207485,12 +208270,20 @@
             "title": "Gamepad"
           },
           {
-            "href": "https://api.w3.org/specifications/screen-wake-lock",
-            "title": "Screen Wake Lock API"
-          },
-          {
             "href": "https://api.w3.org/specifications/push-api",
             "title": "Push API"
+          },
+          {
+            "href": "https://api.w3.org/specifications/FileAPI",
+            "title": "File API"
+          },
+          {
+            "href": "https://api.w3.org/specifications/service-workers",
+            "title": "Service Workers Nightly"
+          },
+          {
+            "href": "https://api.w3.org/specifications/screen-wake-lock",
+            "title": "Screen Wake Lock API"
           }
         ],
         "self": {
@@ -212570,7 +213363,7 @@
     }
   },
   "https://api.w3.org/groups/wg/webperf/specifications": {
-    "fetchedAt": "Sun, 22 Nov 2026 05:28:11 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:28 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
@@ -212675,10 +213468,6 @@
             "title": "Device Memory API"
           },
           {
-            "href": "https://api.w3.org/specifications/navigation-timing-2",
-            "title": "Navigation Timing Level 2"
-          },
-          {
             "href": "https://api.w3.org/specifications/server-timing",
             "title": "Server Timing"
           },
@@ -212701,6 +213490,10 @@
           {
             "href": "https://api.w3.org/specifications/largest-contentful-paint",
             "title": "Largest Contentful Paint"
+          },
+          {
+            "href": "https://api.w3.org/specifications/navigation-timing-2",
+            "title": "Navigation Timing Level 2"
           }
         ],
         "self": {
@@ -214096,13 +214889,13 @@
     }
   },
   "https://api.w3.org/groups/wg/webtransport/participations": {
-    "fetchedAt": "Sun, 25 Oct 2026 03:31:33 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:32 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 9,
+      "total": 10,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/webtransport"
@@ -214143,6 +214936,10 @@
           {
             "href": "https://api.w3.org/participations/49485",
             "title": "Google LLC"
+          },
+          {
+            "href": "https://api.w3.org/participations/49950",
+            "title": "NVIDIA"
           }
         ],
         "self": {
@@ -214188,13 +214985,13 @@
     }
   },
   "https://api.w3.org/groups/wg/webtransport/users": {
-    "fetchedAt": "Sun, 08 Nov 2026 04:49:09 GMT",
+    "fetchedAt": "Sun, 29 Nov 2026 05:57:33 GMT",
     "lastModified": null,
     "data": {
       "page": 1,
       "limit": 500,
       "pages": 1,
-      "total": 27,
+      "total": 28,
       "_links": {
         "up": {
           "href": "https://api.w3.org/groups/wg/webtransport"
@@ -214303,6 +215100,11 @@
           {
             "href": "https://api.w3.org/users/nonxcynisdcg0wsk44k4sss08wgc8ko",
             "title": "David Schinazi",
+            "former": false
+          },
+          {
+            "href": "https://api.w3.org/users/m6gng62uaz48c0wkkg80so00848o0s",
+            "title": "Sun Shin",
             "former": false
           },
           {
